@@ -6,7 +6,7 @@
   <atom:link href="https://jnajem-1.github.io/wisdomai-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Comprehensive feed of all WisdomAI blog posts (42 items).</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 04 Dec 2026 10:17:50 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 19:45:14 +0000</lastBuildDate>
   <ttl>60</ttl>
   <generator>wisdomai_feed.py</generator>
   <item>
@@ -59,11 +59,11 @@
     <media:content url="https://framerusercontent.com/images/q76fFYsRTGpCkzFB05oVPbvAE.png?width=1280&amp;height=732" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Evaluating and improving consistency in AI agents</title>
     <link>https://www.wisdom.ai/blog/evaluating-and-improving-consistency-in-ai-agents</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/evaluating-and-improving-consistency-in-ai-agents</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>Lessons from my summer at WisdomAI building a consistency eval for our AI agent, including the wins, the dead ends, and what finally worked.</description>
+    <media:content url="https://framerusercontent.com/images/IB4Jm9dJkKFurPLCZgYuaJn3HAM.png?width=2560&amp;height=1464" medium="image"/>
   </item>
   <item>
     <title>How WisdomAI caches queries for faster answers</title>
@@ -73,11 +73,11 @@
     <media:content url="https://framerusercontent.com/images/YmBp11S7YgnInsGYi8W9MZntKw.png?width=3840&amp;height=2196" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>How Live Apps Change the Way GTM Teams Act on Data</title>
     <link>https://www.wisdom.ai/blog/how-i-run-gtm-on-live-apps</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/how-i-run-gtm-on-live-apps</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>Forget static dashboards. See how our GTM leaders build Live Apps to analyze, forecast, and plan in one interactive surface, with just a few messages. </description>
+    <media:content url="https://framerusercontent.com/images/jMd1bvsI7ZdTHooVa1Ed6c05Po.png?width=1280&amp;height=732" medium="image"/>
   </item>
   <item>
     <title>Introducing Apache Ossie Standard in WisdomAI</title>
@@ -87,25 +87,25 @@
     <media:content url="https://framerusercontent.com/images/RNbhDV03NkadN6IH8qhM8gV6DY.png?width=2560&amp;height=1464" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Introducing Live Apps: The Live App I use to run WisdomAI</title>
     <link>https://www.wisdom.ai/blog/introducing-live-apps</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/introducing-live-apps</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>WisdomAI CEO Soham Mazumdar gives an inside look into the Live App he uses every day.</description>
+    <media:content url="https://framerusercontent.com/images/NOYUUVXYgvipJ3IoSki8auYLAf8.png?width=1280&amp;height=732" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>A Day in the Life of a SQL Query</title>
     <link>https://www.wisdom.ai/blog/a-day-in-the-life-of-a-sql-query</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/a-day-in-the-life-of-a-sql-query</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>Join WisdomAI Co-Founder and Chief Architect, Guilherme Menezes, as he unpacks why SQL generation is harder than it looks.</description>
+    <media:content url="https://framerusercontent.com/images/LzhjRFhW8BU8oVDQeVoT0CJqeg.png?width=3840&amp;height=2196" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>How To Build A Go To Market (GTM) Context Layer</title>
     <link>https://www.wisdom.ai/blog/gtm-context-layer</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/gtm-context-layer</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>See how WisdomAI’s Head of GTM Strategy &amp;amp; Operations built a GTM context layer that turns hard questions into trusted answers.</description>
+    <media:content url="https://framerusercontent.com/images/uepJSKO0cFFh3gBaSpd9oH8j0M.png?width=1280&amp;height=732" medium="image"/>
   </item>
   <item>
     <title>Reflections on Growing to 100 Employees</title>
@@ -115,11 +115,11 @@
     <media:content url="https://framerusercontent.com/images/C465fIwHJiyuoFSklkMaHpZh1jw.png?width=640&amp;height=366" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>WisdomAI Now Available in ChatGPT Work</title>
     <link>https://www.wisdom.ai/blog/chatgpt-work-partner</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/chatgpt-work-partner</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>WisdomAI is now available in ChatGPT Work. See how you can leverage this partnership to scale trusted Agentic Analytics in the enterprise.</description>
+    <media:content url="https://framerusercontent.com/images/65tx4cdSkYASLyW54UG4fz8cMc.png?width=1280&amp;height=732" medium="image"/>
   </item>
   <item>
     <title>AI Readiness is Not the Same as Data Cleanliness</title>
@@ -129,11 +129,11 @@
     <media:content url="https://framerusercontent.com/images/TBoNndRZibCkQcM2UcCeY8ERSE.png?width=2560&amp;height=1464" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Introducing the new Chat experience — An Agent That Checks Its Own Work</title>
     <link>https://www.wisdom.ai/blog/new-chat-experience</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/new-chat-experience</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>Meet WisdomAI</description>
+    <media:content url="https://framerusercontent.com/images/5AverRA60DAvubYW2KeDmD4JY.png?width=2560&amp;height=1464" medium="image"/>
   </item>
   <item>
     <title>WisdomAI Hackathon 2026: Highlights and Recap</title>
@@ -143,18 +143,18 @@
     <media:content url="https://framerusercontent.com/images/tsHN2i9pOIa5dpR2sef1TFxMQQ.png?width=1280&amp;height=732" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Domain Health</title>
     <link>https://www.wisdom.ai/blog/domain-health</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/domain-health</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>WisdomAI’s Domain Health, part of the Adaptive Context Engine, is the first tool that tells you what is wrong and exactly how to fix it. Learn more.</description>
+    <media:content url="https://framerusercontent.com/images/vbJTUlnJYwoYs281mIHIhxstjbE.png?width=3840&amp;height=2196" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>World Cup Data Analysis: Build Your Own 2026 Dashboard</title>
     <link>https://www.wisdom.ai/blog/world-cup-analysis-2026</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/world-cup-analysis-2026</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>We loaded 96 years of World Cup data into WisdomAI, built a dashboard from a napkin sketch, and broke down the odds for 2026. Here</description>
+    <media:content url="https://framerusercontent.com/images/DjIbDwGi5DxBPR9sGt6BVMNMVAY.png?width=3840&amp;height=2196" medium="image"/>
   </item>
   <item>
     <title>How Wisdom Gets Text-to-SQL Right in Production</title>
@@ -171,11 +171,11 @@
     <media:content url="https://framerusercontent.com/images/TZ7S4UcEas4BzSi089oSogqKcc.png?width=2560&amp;height=1464" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Introducing WisdomAI Embedded Agentic Analytics</title>
     <link>https://www.wisdom.ai/blog/introducing-embedded-agentic-analytics</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/introducing-embedded-agentic-analytics</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>With WisdomAI Embedded Agentic Analytics, you can ship white-labeled AI Analytics in your product in days. See how you can turn data into a differentiator.</description>
+    <media:content url="https://framerusercontent.com/images/QRNBnr6UANJOotgwhOiV5M8AIc.png?width=1752&amp;height=1012" medium="image"/>
   </item>
   <item>
     <title>Introducing WisdomAI Analytics Agents</title>
@@ -185,25 +185,25 @@
     <media:content url="https://framerusercontent.com/images/hiUGLIwur0ATfZ4R3HpK9BVUWo.png?width=1752&amp;height=1012" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Announcing WisdomAI</title>
     <link>https://www.wisdom.ai/blog/announcing-our-partnership-with-teradata</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/announcing-our-partnership-with-teradata</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>Now your team can use WisdomAI Agentic Analytics directly in Teradata AI Studio. Go from governed data to action with conversational BI and enterprise context.</description>
+    <media:content url="https://framerusercontent.com/images/t6G0e46qgOXepnv5hRotV9jljbo.png?width=2706&amp;height=1620" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>What it actually takes to make AI analytics work on your data</title>
     <link>https://www.wisdom.ai/blog/spring-2026-product-update</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/spring-2026-product-update</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>Most AI analytics tools lack a managed and governed approach to enterprise context. Our latest launches make agentic analytics attainable and efficient.</description>
+    <media:content url="https://framerusercontent.com/images/eVi5tv9juxHOOZuCW3n5GjsFp8.png?width=880&amp;height=500" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Announcing our Federated Agentic Intelligence Platform</title>
     <link>https://www.wisdom.ai/blog/announcing-federated-agentic-intelligence-platform</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/announcing-federated-agentic-intelligence-platform</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>WisdomAI recently announced the launch of the Federated Agentic Intelligence Platform, introducing a new model for turning raw enterprise data into trusted decisions.</description>
+    <media:content url="https://framerusercontent.com/images/tXgsZGsmJToc5NjPg7vQIeO1U.png?width=2728&amp;height=1558" medium="image"/>
   </item>
   <item>
     <title>Announcing our $50M Series A funding led by Kleiner Perkins</title>
@@ -227,11 +227,11 @@
     <media:content url="https://framerusercontent.com/images/UkmdFoIwOQptnPIrlJR41x1FyeQ.png?width=1280&amp;height=732" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Maximizing the Value of Healthcare Data: WisdomAI Achieves HIPAA Compliance</title>
     <link>https://www.wisdom.ai/blog/wisdomai-is-hipaa-compliant</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/wisdomai-is-hipaa-compliant</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>WisdomAI is now HIPAA compliant, enabling healthcare organizations to securely use its AI Data Analyst to leverage vast and complex healthcare data for faster, evidence-based decisions, improved operations, and better patient outcomes.</description>
+    <media:content url="https://framerusercontent.com/images/uzxcZJHgCyVzo9SdMj7UlZjAeE.png?width=1280&amp;height=732" medium="image"/>
   </item>
   <item>
     <title>Introducing Proactive Agents: Your Always-On AI Data Analyst</title>
@@ -255,11 +255,11 @@
     <media:content url="https://framerusercontent.com/images/sSYMUIw88RganowCQwXnQy0YQ.png?width=1280&amp;height=732" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Data Innovators: Mark Nelson, ex-CEO Tableau</title>
     <link>https://www.wisdom.ai/blog/data-innovators-mark-nelson</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/data-innovators-mark-nelson</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>Discover the future of business intelligence with Mark Nelson, former Tableau CEO, as he discusses the evolution from dashboards to conversational AI with Soham Mazumdar, CEO of WisdomAI.</description>
+    <media:content url="https://framerusercontent.com/images/0ZrZ145h4uSI8aOLxu7f6j9uv0c.png?width=874&amp;height=492" medium="image"/>
   </item>
   <item>
     <title>WisdomAI and Google Cloud Join Forces to Turn Enterprise Data into Instant Insights</title>
@@ -276,18 +276,18 @@
     <media:content url="https://framerusercontent.com/images/Ya0wMy0kmHakBfoyn4WeP0njRU.png?width=874&amp;height=492" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Our Manifesto to Transform Enterprise Data into Actionable Wisdom</title>
     <link>https://www.wisdom.ai/blog/wisdomai-manifesto</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/wisdomai-manifesto</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>Outlining the 5 Pillars we</description>
+    <media:content url="https://framerusercontent.com/images/nb5qxeDlnMM6IAYKtekzyHMi2ac.png?width=1280&amp;height=732" medium="image"/>
   </item>
   <item>
-    <title>WisdomAI</title>
+    <title>Data Innovators: Nitin Gupta</title>
     <link>https://www.wisdom.ai/blog/data-innovators-nitin-gupta</link>
     <guid isPermaLink="true">https://www.wisdom.ai/blog/data-innovators-nitin-gupta</guid>
-    <description>WisdomAI delivers agentic analytics and context-aware AI agents to automate data insights, transform enterprise analytics, and drive business outcomes with proactive, conversational tools. </description>
-    <media:content url="https://framerusercontent.com/images/3dwEqXixSARHiIL3AU92iLQiDw.png" medium="image"/>
+    <description>Choosing Wisely with Data &amp;amp; AI&amp;amp;quot; with Nitin Gupta, Head of Enterprise Analytics, Data &amp;amp; AI, Visa</description>
+    <media:content url="https://framerusercontent.com/images/XHJeGFIqHLyTvOxtXyJAOxFCoIg.png?width=874&amp;height=492" medium="image"/>
   </item>
   <item>
     <title>Data Innovators: Tal Shaked</title>
