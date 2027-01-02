@@ -6,7 +6,7 @@
   <atom:link href="https://jnajem-1.github.io/wisdomai-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Comprehensive feed of all WisdomAI blog posts (47 items).</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 00:47:02 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 07:48:52 +0000</lastBuildDate>
   <ttl>60</ttl>
   <generator>wisdomai_feed.py</generator>
   <item>
